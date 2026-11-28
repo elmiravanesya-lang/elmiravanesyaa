@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio">
+  <title>Portfolio | XI TKJ 1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="#home">XI <span>TKJ 1</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a class="nav-link active" href="#about">About Me</a></li>
+        <li><a class="nav-link" href="#skill">Skill</a></li>
+        <li><a class="nav-link" href="#experience">Experience</a></li>
+        <li><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+        <h1>Halo, saya Elmira Vanesya </h1>
+        <p class="hero-description">Belajar, berkembang, dan mengenal lebih jauh dunia teknologi komputer dan jaringan.</p>
+        <a class="button button-primary" href="#about">Kenali Saya</a>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">PERKENALAN</p>
+        <h2>About Me</h2>
+        <p>Informasi singkat mengenai diri saya.</p>
+      </div>
+      <div class="about-grid">
+        <div class="profile-frame">
+          <!-- Ganti profile-placeholder.svg dengan foto sendiri di folder images -->
+          <img src="ftku.jpg" alt="Foto profil" class="profile-image">
+        </div>
+        <div class="identity-card">
+          <h3>Identitas Diri</h3>
+          <div class="table-wrap">
+            <table>
+              <tbody>
+                <tr><th>Nama</th><td>Elmira Vanesya</td></tr>
+                <tr><th>Kelas</th><td>XI TKJ 1</td></tr>
+                <tr><th>Jurusan</th><td>Teknik Komputer dan Jaringan</td></tr>
+                <tr><th>Sekolah</th><td>SMKN 1 NGLEGOK</td></tr>
+                <tr><th>Hobi</th><td>Bernyanyi dan menari</td></tr>
+                <tr><th>Cita-cita</th><td>Berkarier di bidang teknologi</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="skill">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">KEMAMPUAN</p>
+          <h2>My Skills</h2>
+          <p>Beberapa kemampuan yang sedang saya pelajari.</p>
+        </div>
+        <div class="card-grid">
+          <article class="info-card"><div class="card-icon">⌨</div><h3>Computer Basics</h3><p>Memahami penggunaan komputer dan perangkat pendukungnya.</p></article>
+          <article class="info-card"><div class="card-icon">⌘</div><h3>Networking</h3><p>Mempelajari dasar jaringan komputer dan konfigurasi perangkat.</p></article>
+          <article class="info-card"><div class="card-icon">✦</div><h3>Web Design</h3><p>Mengenal HTML, CSS, dan JavaScript untuk membuat website.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="experience">
+      <div class="section-heading">
+        <p class="eyebrow">PERJALANAN</p>
+        <h2>Experience</h2>
+        <p>Pengalaman belajar dan kegiatan yang pernah diikuti.</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item"><span class="timeline-dot"></span><div><p class="timeline-date">2026</p><h3>Pembelajaran di XI TKJ 1</h3><p>Mempelajari dasar komputer, jaringan, perangkat keras, dan pemrograman.</p></div></article>
+        <article class="timeline-item"><span class="timeline-dot"></span><div><p class="timeline-date">2026</p><h3>Pra Praktik Kerja Lapangan</h3><p>Mengenal lingkungan kerja serta belajar menerapkan keterampilan di bidang teknologi.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="gallery">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">DOKUMENTASI</p>
+          <h2>Gallery</h2>
+          <p>Beberapa dokumentasi kegiatan dan pembelajaran.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-item"><img src="belajar.jpg" alt="Ilustrasi kegiatan belajar"><figcaption>Kegiatan belajar</figcaption></figure>
+          <figure class="gallery-item"><img src="komputer.jpg" alt="Ilustrasi komputer"><figcaption>Praktik komputer</figcaption></figure>
+          <figure class="gallery-item"><img src="jaringan.jpg" alt="Ilustrasi jaringan"><figcaption>Belajar jaringan</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <div class="section-heading">
+        <p class="eyebrow">HUBUNGI SAYA</p>
+        <h2>Contact</h2>
+        <p>Kirim pesan melalui formulir berikut.</p>
+      </div>
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-group"><label for="name">Nama</label><input type="text" id="name" name="name" placeholder="Masukkan nama" required></div>
+          <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="nama@email.com" required></div>
+        </div>
+        <fieldset class="form-group">
+          <legend>Jenis Kelamin</legend>
+          <div class="radio-options">
+            <label><input type="radio" name="gender" value="Laki-laki" required> Laki-laki</label>
+            <label><input type="radio" name="gender" value="Perempuan"> Perempuan</label>
+          </div>
+        </fieldset>
+        <div class="form-group"><label for="trait">Ciri Khas</label><input type="text" id="trait" name="trait" placeholder="Contoh: kreatif, disiplin, suka belajar"></div>
+        <div class="form-group"><label for="message">Pesan</label><textarea id="message" name="message" rows="5" placeholder="Tuliskan pesanmu..." required></textarea></div>
+        <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+        <div class="form-actions"><button class="button button-primary" type="submit">Kirim</button><button class="button button-outline" type="reset">Reset</button></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container"><p>© <span id="year"></span> Portfolio saya ini dibuat untuk pembelajaran.</p><a href="#home">Kembali ke atas ↑</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
